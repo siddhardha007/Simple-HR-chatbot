@@ -1,0 +1,2 @@
+#ignore all the files in the root directory(.env)
+.env
